@@ -69,8 +69,8 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
 
-    <PackageReference Include="UnityEngine.Modules" Version="6000.3.17" IncludeAssets="compile" PrivateAssets="all" />
-    <PackageReference Include="R.E.P.O.GameLibs.Mirror.Steam" Version="0.5.1-ngd.0" PrivateAssets="all" />
+    <PackageReference Include="UnityEngine.Modules" Version="6000.3.26" IncludeAssets="compile" PrivateAssets="all" />
+    <PackageReference Include="R.E.P.O.Modding.GameLibs.Steam" Version="0.5.4-ngd.0" PrivateAssets="all" />
     <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.*" PrivateAssets="all" />
     
     <PackageReference Include="Zehs.REPOLib" Version="4.*" PrivateAssets="all" />
