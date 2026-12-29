@@ -7,6 +7,7 @@ using BepInEx.Bootstrap;
 using HarmonyLib;
 using Mutators.Assets.Loaders;
 using Mutators.Extensions;
+using Mutators.Localization;
 using Mutators.Logging.Loggers;
 using Mutators.Managers;
 using Mutators.Mutators;
@@ -75,6 +76,8 @@ public class RepoMutators : BaseUnityPlugin
         // Prevent the plugin from being deleted
         this.gameObject.transform.parent = null;
         this.gameObject.hideFlags = HideFlags.HideAndDontSave;
+        
+        LocalizationTableLoader.RegisterAll();
 
         Settings = new ModSettings(Config);
         MutatorSettings.Initialize(Config);

@@ -1,0 +1,134 @@
+{
+  "mutators": {
+    "none": {
+      "name": "None",
+      "description": "A normal run, no special effects"
+    },
+    "out-with-a-bang": {
+      "name": "Out With a Bang!",
+      "description": "Monsters explode on death"
+    },
+    "apollo-11": {
+      "name": "Apollo 11",
+      "description": "Level-wide Zero-Gravity"
+    },
+    "ultra-violence": {
+      "name": "Ultra-Violence",
+      "description": "Immediately activates the final extraction phase"
+    },
+    "duck-this": {
+      "name": "Duck This",
+      "description": "Ducks aggro on sight instead of on interaction\nAlways spawn at least 1 duck"
+    },
+    "protect-the-president": {
+      "name": "Protect the President",
+      "description": "A random player becomes the \"President\"\nIf they die, everyone else self-destructs",
+      "role": {
+        "self": "You are the president",
+        "other": "{playerName} is the president",
+        "unknown": "Someone is the president"
+      },
+      "death": {
+        "named": "President {playerName} has died.",
+        "unknown": "The president has died."
+      },
+      "failure": {
+        "named": "We have failed {playerName}",
+        "unknown": "We have failed the president"
+      },
+      "health": {
+        "named": "{playerName}: {health}/{maxHealth}",
+        "unknown": "President: {health}/{maxHealth}"
+      }
+    },
+    "one-shot-one-kill": {
+      "name": "One Shot, One Kill",
+      "description": "Any damage taken by a player is lethal"
+    },
+    "rusty-servos": {
+      "name": "Rusty Servos",
+      "description": "Players cannot jump\n+3 Grab Range"
+    },
+    "handle-with-care": {
+      "name": "Handle With Care",
+      "description": "Valuables are worth more but break on any impact"
+    },
+    "hunting-season": {
+      "name": "Hunting Season",
+      "description": "No valuables spawn, weapons spawn instead",
+      "respawn-time": "Enemy respawn time capped at {seconds} {seconds:plural:second|seconds}"
+    },
+    "there-can-only-be-one": {
+      "name": "There Can Only Be One",
+      "description": "All monster spawns are of the same type"
+    },
+    "volatile-cargo": {
+      "name": "Volatile Cargo",
+      "description": "Valuables explode on destruction\nExplosion radius and strength based on value"
+    },
+    "sealed-away": {
+      "name": "Sealed Away",
+      "description": "Breaking valuables has a chance to spawn monsters"
+    },
+    "protect-the-weak": {
+      "name": "Protect the Weak",
+      "description": "Protect your weaker friends!",
+      "role": {
+        "bodyguard": "You are the bodyguard, you have increased health\nYour tranq gun has infinite ammo\nYou die if you are the last one standing\nProtect your friends!",
+        "protected": "You are fragile but {playerName} will protect you!\n{playerName} dies if they are the last one standing"
+      }
+    },
+    "firing-my-laser": {
+      "name": "Firing My Laser",
+      "description": "Fire your laser by pressing {specialActionKey}\nUncontrollably fire your laser when taking damage",
+      "description-action-only": "Fire your laser by pressing {specialActionKey}",
+      "description-hurt-only": "Uncontrollably fire your laser when taking damage",
+      "description-disabled": "Laser module not installed..."
+    },
+    "voiceover": {
+      "name": "Voiceover",
+      "description": "Player voices are shuffled"
+    },
+    "the-floor-is-lava": {
+      "name": "The Floor Is Lava",
+      "description": "You take damage while standing on the floor",
+      "immune": "{playerNames} {playerCount:plural:is|are} immune to lava damage!"
+    },
+    "less-is-more": {
+      "name": "Less Is More",
+      "description": "Valuables are worth less but gain value when hit\nNormal breaking mechanics apply"
+    },
+    "amalgam": {
+      "name": "Amalgam",
+      "description": "You’ve been here before — just not all at once"
+    },
+    "null-signal": {
+      "name": "Null Signal",
+      "description": "Active Mutator information is hidden"
+    },
+    "size-matters": {
+      "name": "Size Matters",
+      "description": "All players are shrunk",
+      "description-targets": "{targets} are shrunk",
+      "targets": {
+        "players": "Players",
+        "valuables": "valuables",
+        "enemies": "enemies",
+        "carts": "carts"
+      }
+    },
+    "insurance-fraud": {
+      "name": "Insurance Fraud",
+      "description": "Valuables split their value between nearby valuables when broken"
+    }
+  },
+  "items": {
+    "temporary": "{itemName} (Temporary)",
+    "bodyguard-only": "{itemName} (Bodyguard Only)"
+  },
+  "lists": {
+    "separator": ", ",
+    "two": "{first} and {last}",
+    "many": "{items}, and {last}"
+  }
+}
